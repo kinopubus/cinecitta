@@ -18,6 +18,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.64",
+          "date": "2026-12-08",
+          "localizedDescription": "Новая версия 2.64. Что нового читайте в канале поддержки",
+          "downloadURL": "https://github.com/kinopubus/cinecitta/releases/download/v2.64/cp_2.64-08122026.ipa",
+          "size": 26985257,
+          "sha256": "d092ba75d1eeef2df6d3bcb694ea87618336e9b4a6762d8121cf454ecb17d8a3",
+          "minOSVersion": "17.5"
+        },
+        {
           "version": "2.63",
           "date": "2026-11-22",
           "localizedDescription": "Новая версия 2.63. Что нового читайте в канале поддержки",
